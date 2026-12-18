@@ -32,6 +32,7 @@ Full-stack **Online Food Ordering System (Campus Eats)** containerized with Dock
 
 ---
 
+<<<<<<< HEAD
 ## Q1. Docker Containerization & Kubernetes Deployment
 
 ### 1. Docker Hub Images
@@ -167,3 +168,5 @@ Controlled latency test to demonstrate alert firing:
 - **Screenshots:** [docs/screenshots/](docs/screenshots/)
 - **Monitoring Guide & Dashboard JSON:** [monitoring/README.md](monitoring/README.md), [monitoring/grafana/food-ordering-dashboard.json](monitoring/grafana/food-ordering-dashboard.json)
 - **PR Description Template:** [docs/PR_DESCRIPTION.md](docs/PR_DESCRIPTION.md)
+=======
+>>>>>>> upstream/master
